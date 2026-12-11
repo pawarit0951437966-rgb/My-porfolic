@@ -1,0 +1,256 @@
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* กำหนดรูปแบบหน้าเว็บไซต์ */
+body {
+    font-family: "Chewy", system-ui;
+  font-weight: 600;
+  font-style: normal;
+  background-color: #530279;
+}
+
+.browser {
+    max-width: 1950px;
+    margin: auto;
+    background-color: #be0c5f;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0px 8px 30px rgba(0, 0, 0, 10);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 55px;
+    background-color: #a817bb;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 500;
+    color: #f142bd;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #eea2d7;
+    font-size: 23px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: rgb(78, 1, 59);
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    min-height: 240px;
+    padding: 40px 20px;
+    background-color: #b351ec;
+    gap: 60px;
+}
+
+.profile-icon {
+    width: 200px;
+    height: 200px;
+    border-radius: 20%;
+    background: #f142bd;
+    border: 1px solid #912e73;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+}
+
+/*รูปภาพโปร์ไฟล์*/
+.profile-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.head {
+    width: 70px;
+    height: 70px;
+    background: #924b7d;
+    border-radius: 50%;
+    position: absolute;
+    top: 60px;
+    left: 60px;
+}
+.body {
+    width: 100px;
+    height: 100px;
+    background: #924b7d;
+    position: absolute;
+    bottom: 0px;
+    left: 50px;
+    border-radius: 60px 60px 0 0;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+.hero-text p{
+font-size: 25px;
+color: blue;
+line-height: 1.5;
+}
+
+/*project Section */
+.projects {
+    padding: 15px 48px 55px;
+    background-color:#784b92
+}
+
+.projects h2 {
+    font-size: 30px;
+    margin-bottom: 14px;
+    color:#924b7d
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.project-card {
+    background: gray;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 22px rgba(19, 16, 151, 0.1);
+    transition: .5s;/
+    *ความเร็วการเตรื่อนไหวของกล่องในการคลิก*/
+
+}
+
+.projects-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0px 12px 30px rgba(0,0,0,0.2);
+} 
+
+project-image {
+    height: 100px;
+    border-radius: 23px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.project-one{
+    background: #d2cdf5;
+    color: #443b79;
+}
+
+.project-two{
+    background: #e6e5eb;
+    color: #58273e;
+}
+
+.project-three{
+    background: #dacdf3;
+    color: #e77f7f;
+}
+
+/* Project Description */
+.description {
+    display:flex;
+    flex-direction:column;
+    gap: 10px;
+}
+
+.line{
+    height: 15px;
+    background:#d0cec8;
+    border-radius: 10px;
+}
+
+.line-long{
+    width: 70%;
+}
+
+/*contact Saction */
+.contact{
+    padding: 15px 48px 55px;
+    background-conlor:#b351ec;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 20px;
+}
+
+.contact-text h2{
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.contact-text p{
+    font-size: 20px;
+    color: blue;
+}
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form texttarea{
+    width: 100%;
+    padding: 12px 20px;
+    border: 1px solid red;
+    border-radius: 7px;
+    font-family: 'Prompt' ,sans-serif;
+font-size: 20px;
+outline: none;
+background: skyblue;
+}
+
+.contact-form input {
+    height: 55px;
+}
+
+.contact-form texttarea{
+    height: 100px;
+    resize: vertical;
+}
+
+.contact-form input,
+.contact-form texttarea{
+    border-color: pink;
+}
+
+.contact-form button{
+    width: 150px;
+    padding: 5px;
+    border: none;
+    border-radius: 30px;
+    background: #5b4bb2;
+    color: white;
+    font-family: "Merienda", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.contact-form button{
+    background: rgba(169, 194, 186, 0.267);
+}
+
